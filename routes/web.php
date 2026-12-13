@@ -38,3 +38,10 @@ Route::middleware('auth')->group(function () {
         Route::resource('buku', BukuController::class);
     });
 });
+Route::get('/cek-storage', function () {
+    return [
+        'base_path' => base_path(),
+        'public_disk' => Storage::disk('public')->path(''),
+        'files' => Storage::disk('public')->allFiles(),
+    ];
+});
