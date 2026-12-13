@@ -1,0 +1,6 @@
+kind: wasmer.io/App.v0
+owner: worowiloka
+name: project-crud-uas
+volumes:
+  - name: uploads
+    mount: /app/storage/app/public
