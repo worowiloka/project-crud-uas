@@ -13,7 +13,7 @@ class DatabaseSeeder extends Seeder
         User::create([
             'name'     => 'Administrator',
             'username' => 'admin',
-            'password' => 'admin123',
+            'password' => env('ADMIN_PASSWORD', 'admin123'),
         ]);
 
         $data = [

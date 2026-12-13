@@ -1,0 +1,15 @@
+# CONTOH saja. Ganti nama file jadi app.yaml hanya jika kamu deploy lewat CLI (wasmer deploy).
+# Kalau deploy lewat dashboard Wasmer (Import from Git), cukup aktifkan "Enable Database -> MySQL"
+# dan isi Environment Variables di dashboard. Cek format terbaru di https://docs.wasmer.io
+kind: wasmer.io/App.v0
+name: nama-app-kamu
+owner: username-wasmer-kamu
+package: .
+capabilities:
+  database:
+    engine: mysql
+volumes:
+  # Supaya gambar upload tidak hilang saat deploy ulang.
+  # Sesuaikan path dengan lokasi project di server.
+  - name: uploads
+    mount: /app/storage/app/public
