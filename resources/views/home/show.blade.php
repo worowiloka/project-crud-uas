@@ -14,7 +14,7 @@
         <div class="col-md-4">
             @if ($buku->gambar)
                 <img
-                    src="{{ asset('storage/' . (str_starts_with($buku->gambar, 'buku/') ? $buku->gambar : 'buku/' . $buku->gambar)) }}"
+                    src="{{ $buku->gambar_url }}"
                     class="cover rounded-4 shadow"
                     alt="{{ $buku->judul_buku }}"
                 >
@@ -71,7 +71,7 @@
 
                             @if ($b->gambar)
                                 <img
-                                    src="{{ asset('storage/' . (str_starts_with($b->gambar, 'buku/') ? $b->gambar : 'buku/' . $b->gambar)) }}"
+                                    src="{{ $b->gambar_url }}"
                                     class="cover"
                                     alt="{{ $b->judul_buku }}"
                                 >

@@ -44,7 +44,7 @@
                         <td>
                             @if ($b->gambar)
                                 <img
-                                    src="{{ asset('storage/' . (str_starts_with($b->gambar, 'buku/') ? $b->gambar : 'buku/' . $b->gambar)) }}"
+                                    src="{{ $b->gambar_url }}"
                                     class="thumb"
                                     alt="{{ $b->judul_buku }}"
                                     style="width: 75px; height: 105px; object-fit: cover; border-radius: 6px;"

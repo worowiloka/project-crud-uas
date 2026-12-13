@@ -30,7 +30,8 @@ class Buku extends Model
             ? $this->gambar
             : 'buku/' . $this->gambar;
 
-        // Buat URL gambar dari storage public
-        return Storage::disk('public')->url($path);
+        // URL gambar disajikan lewat rute /gambar (tanpa ekstensi di path),
+        // supaya tidak dicegat web server sebagai file statis.
+        return route('gambar', ['f' => $path]);
     }
 }
